@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.17](https://github.com/grafana/xk6-sm/compare/v2.0.16...v2.0.17) (2026-12-01)
+
+
+### Miscellaneous Chores
+
+* Update ghcr.io/grafana/grafana-build-tools Docker tag to v2.2.0 ([#628](https://github.com/grafana/xk6-sm/issues/628)) ([bdcb905](https://github.com/grafana/xk6-sm/commit/bdcb905bf63a1fa778ad305b360a4ed8fd78235d))
+* Update module github.com/grafana/gsm-api-go-client to v0.3.9 ([#624](https://github.com/grafana/xk6-sm/issues/624)) ([96ee797](https://github.com/grafana/xk6-sm/commit/96ee797ba01a845886ab7a11c68c208da2bfd570))
+
 ## [2.0.16](https://github.com/grafana/xk6-sm/compare/v2.0.15...v2.0.16) (2026-11-16)
 
 
