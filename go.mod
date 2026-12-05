@@ -10,7 +10,7 @@ require (
 	github.com/prometheus/common v0.74.0
 	github.com/quasilyte/go-ruleguard/dsl v0.3.23
 	github.com/sirupsen/logrus v1.10.2
-	github.com/spf13/afero v1.15.0
+	github.com/spf13/afero v1.16.1
 	github.com/stretchr/testify v1.12.1
 	go.k6.io/k6 v1.8.3
 	golang.org/x/time v0.16.0
