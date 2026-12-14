@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.18](https://github.com/grafana/xk6-sm/compare/v2.0.17...v2.0.18) (2026-12-11)
+
+
+### Miscellaneous Chores
+
+* Update ghcr.io/grafana/grafana-build-tools Docker tag to v2.2.1 ([#633](https://github.com/grafana/xk6-sm/issues/633)) ([b39e4d1](https://github.com/grafana/xk6-sm/commit/b39e4d15dcb9ffac8fc60d4557d06acf391662e6))
+* Update module golang.org/x/net to v0.64.0 [SECURITY] ([#635](https://github.com/grafana/xk6-sm/issues/635)) ([23cfe58](https://github.com/grafana/xk6-sm/commit/23cfe58625fcdb01bab7a96e0564b0410cec8968))
+
 ## [2.0.17](https://github.com/grafana/xk6-sm/compare/v2.0.16...v2.0.17) (2026-12-01)
 
 
