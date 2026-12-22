@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.1.21](https://github.com/grafana/xk6-sm/compare/v1.1.20...v1.1.21) (2026-12-22)
+
+
+### Miscellaneous Chores
+
+* Update googleapis/release-please-action digest to 27f1e90 ([#639](https://github.com/grafana/xk6-sm/issues/639)) ([8507638](https://github.com/grafana/xk6-sm/commit/8507638a99182d76480acd90a1be7dadb0d2911e))
+* Update module github.com/spf13/afero to v1.16.1 ([#632](https://github.com/grafana/xk6-sm/issues/632)) ([f5f11fb](https://github.com/grafana/xk6-sm/commit/f5f11fbabe54c2dd084960d1dbe796e04ffb5055))
+* Update module golang.org/x/net to v0.64.0 [SECURITY] ([#637](https://github.com/grafana/xk6-sm/issues/637)) ([401cc45](https://github.com/grafana/xk6-sm/commit/401cc458b7a9f00bbee91ea1ccfac0b9f3291883))
+
 ## [1.1.20](https://github.com/grafana/xk6-sm/compare/v1.1.19...v1.1.20) (2026-11-16)
 
 
