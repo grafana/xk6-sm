@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.0.19](https://github.com/grafana/xk6-sm/compare/v2.0.18...v2.0.19) (2026-12-30)
+
+
+### Miscellaneous Chores
+
+* Update ghcr.io/grafana/grafana-build-tools Docker tag to v2.3.0 ([#636](https://github.com/grafana/xk6-sm/issues/636)) ([2525f04](https://github.com/grafana/xk6-sm/commit/2525f04e40982cfac8c72c4ef88d9ca2e12dee2f))
+* Update googleapis/release-please-action digest to 27f1e90 ([#638](https://github.com/grafana/xk6-sm/issues/638)) ([cd383fd](https://github.com/grafana/xk6-sm/commit/cd383fd00512730303e07fcd1a4ae6442be642f3))
+* Update module github.com/grafana/gsm-api-go-client to v0.3.11 ([#630](https://github.com/grafana/xk6-sm/issues/630)) ([e2fe71e](https://github.com/grafana/xk6-sm/commit/e2fe71e60b03b5c4c58b8b70f80712ad291da98d))
+* Update module github.com/spf13/afero to v1.16.1 ([#631](https://github.com/grafana/xk6-sm/issues/631)) ([b5af58e](https://github.com/grafana/xk6-sm/commit/b5af58eb4538c59a7cea728e4fd44f756a2a0b7a))
+* Update module go.opentelemetry.io/otel/exporters/otlp/otlptrace to v1.48.0 [SECURITY] ([#645](https://github.com/grafana/xk6-sm/issues/645)) ([5eb0167](https://github.com/grafana/xk6-sm/commit/5eb0167862e23024ae0d2cda2626214372151526))
+* Update module go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc to v1.48.0 [SECURITY] ([#646](https://github.com/grafana/xk6-sm/issues/646)) ([c9ef2ff](https://github.com/grafana/xk6-sm/commit/c9ef2ff45f003ff375f640d895ae4c43c354d740))
+* Update module go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp to v1.48.0 [SECURITY] ([#647](https://github.com/grafana/xk6-sm/issues/647)) ([e4bb763](https://github.com/grafana/xk6-sm/commit/e4bb763720147dda3a7ebe5228a353493d898586))
+
 ## [2.0.18](https://github.com/grafana/xk6-sm/compare/v2.0.17...v2.0.18) (2026-12-11)
 
 
